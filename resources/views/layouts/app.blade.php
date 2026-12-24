@@ -134,6 +134,7 @@
             <a href="{{ route('home') }}#skills" class="hover:text-white transition">{{ __('nav.skills') }}</a>
             <a href="{{ route('home') }}#about" class="hover:text-white transition">{{ __('nav.about') }}</a>
             <a href="{{ route('cv') }}" class="hover:text-white transition">{{ __('nav.cv') }}</a>
+            <a href="{{ route('client') }}" class="hover:text-white transition">{{ __('nav.business') }}</a>
             <a href="{{ route('home') }}#contact" class="hover:text-white transition">{{ __('nav.contact') }}</a>
         </div>
 

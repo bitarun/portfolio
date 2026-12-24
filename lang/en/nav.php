@@ -6,5 +6,6 @@ return [
     'about' => 'About',
     'contact' => 'Contact',
     'cv' => 'CV',
+    'business' => 'For businesses',
     'home' => 'Home',
 ];
