@@ -18,6 +18,6 @@
         @else
             <div class="sk-wrap l-{{ $d['layout'] }}"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
         @endif
-        @if($hasVideo)<div class="vplay"><span class="vbtn"><b>▶</b><span class="vlabel">{{ __('client.watch_video_short') }}</span></span></div>@endif
+        @if($hasVideo)<div class="vplay"><span class="vbtn"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></b><span class="vlabel">{{ __('client.watch_video_short') }}</span></span></div>@endif
     </div>
 </div>

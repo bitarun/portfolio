@@ -68,6 +68,7 @@
         .logo{font-weight:800;font-size:20px;font-family:'Inter',sans-serif}
         .logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
         .nav-r{display:flex;gap:10px;align-items:center;font-size:14px}
+        .nav-r .lbl-s{display:none}
         .pill{display:inline-block;border:1px solid var(--line);padding:6px 14px;border-radius:99px;color:var(--muted);transition:.25s;cursor:pointer;background:none}
         .pill:hover{color:var(--text);border-color:var(--blue)}
         .pill.lang{color:var(--text);font-family:'Inter',sans-serif}
@@ -268,12 +269,18 @@
         .vplay{position:absolute;inset:0;z-index:3;display:grid;place-items:center;pointer-events:none;background:radial-gradient(circle at center,rgba(11,13,23,.6),rgba(11,13,23,.1) 70%)}
         .vbtn{display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:auto;cursor:pointer;color:#fff;transition:transform .25s}
         .vbtn:hover{transform:scale(1.07)}
-        .vbtn b{width:78px;height:78px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-size:28px;padding-inline-start:5px;animation:ring 2.2s infinite}
+        .vbtn b{width:78px;height:78px;border-radius:50%;background:var(--grad);display:grid;place-items:center;padding-inline-start:4px;animation:ring 2.2s infinite}
         .vlabel{font-size:14px;font-weight:700;background:rgba(11,13,23,.8);border:1px solid var(--line);padding:4px 16px;border-radius:99px;white-space:nowrap}
         @keyframes ring{0%{box-shadow:0 0 0 0 rgba(255,95,168,.65),0 10px 40px rgba(255,95,168,.45)}70%{box-shadow:0 0 0 24px rgba(255,95,168,0),0 10px 40px rgba(255,95,168,.45)}100%{box-shadow:0 0 0 0 rgba(255,95,168,0),0 10px 40px rgba(255,95,168,.45)}}
         .pill.vid{background:var(--grad);border-color:transparent;color:#fff;font-weight:700;box-shadow:0 8px 24px -10px var(--pink)}
         .pill.vid:hover{color:#fff;border-color:transparent;transform:translateY(-2px)}
         .play{display:none}
+        /* inline SVG icons (look the same on every phone, unlike text glyphs) */
+        svg.pi{width:13px;height:13px;fill:currentColor;margin-inline-end:7px;vertical-align:-2px;flex:0 0 auto}
+        svg.pi.st{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;margin-inline-end:8px;vertical-align:-3px}
+        svg.ext{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-inline-start:5px;vertical-align:-1px}
+        .pill.vid{display:inline-flex;align-items:center;justify-content:center}
+        .vbtn b svg{width:30px;height:30px;fill:#fff;margin:0}
 
         /* hero with a live sample next to the headline */
         .hero{display:grid;grid-template-columns:1.02fr 1fr;gap:44px;align-items:center;text-align:start;padding:64px 20px 56px}
@@ -349,7 +356,7 @@
         .sep ul{list-style:none;display:grid;gap:8px}
         .sep li{display:flex;gap:8px;font-size:15px}
         .sep .in li::before{content:"✓";color:#3ddc97}
-        .sep .out li::before{content:"↗";color:var(--blue)}
+        .sep .out li::before{content:"";display:inline-block;width:13px;height:13px;flex:0 0 auto;background:var(--blue);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat}
         .sep .foot{margin-top:16px}
         /* price */
         .pbanner{margin-top:28px;border-radius:22px;padding:2px;background:linear-gradient(120deg,var(--blue),var(--pink),var(--violet),var(--blue));background-size:300% 100%;animation:shine 7s linear infinite}
@@ -379,7 +386,8 @@
             .about-text p{margin-inline:auto}
             .proj{grid-template-columns:1fr}.proj.alt .shot{order:0}
             .hero{padding-top:40px}  .note{flex-direction:column}.why,.two,.sep-cols{grid-template-columns:1fr}
-            .nav-r .hide-m{display:none}
+            .nav-r .lbl-l{display:none}.nav-r .lbl-s{display:inline}
+            .nav-r{gap:8px}.nav-r .pill{padding:7px 14px;font-size:13px}
         }
         @media(max-width:900px){
             .hero{grid-template-columns:1fr;text-align:center;gap:34px}
@@ -404,7 +412,7 @@
 <nav class="top"><div class="wrap">
         <a class="logo" href="{{ route('client') }}">Bita<span>Dev</span></a>
         <div class="nav-r">
-            <a class="pill hide-m" href="{{ route('home') }}">{{ __('client.for_hiring') }}</a>
+            <a class="pill" href="{{ route('home') }}"><span class="lbl-l">{{ __('client.for_hiring') }}</span><span class="lbl-s">{{ __('client.for_hiring_short') }}</span></a>
             <a class="pill lang" href="{{ route('locale.switch', $other) }}">{{ strtoupper($other) }}</a>
         </div>
     </div></nav>
@@ -479,8 +487,8 @@
                 <p class="price-line"><em>{{ __('client.from_price', ['price' => $num($d['price'])]) }}</em></p>
                 <div class="links">
                     <button type="button" class="btn p" style="padding:9px 22px" data-open="{{ $it['slug'] }}" data-tab="info">{{ __('client.details_btn') }}</button>
-                    @if($hasVideo)<button type="button" class="pill vid" data-open="{{ $it['slug'] }}" data-tab="video">{{ __('client.watch_video') }}</button>@endif
-                    @if($p?->github_url)<a class="pill" href="{{ $p->github_url }}" target="_blank" rel="noopener">GitHub ↗</a>@endif
+                    @if($hasVideo)<button type="button" class="pill vid" data-open="{{ $it['slug'] }}" data-tab="video"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>{{ __('client.watch_video') }}</button>@endif
+                    @if($p?->github_url)<a class="pill" href="{{ $p->github_url }}" target="_blank" rel="noopener">GitHub<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>@endif
                 </div>
             </div>
         </article>
@@ -626,9 +634,9 @@
                 @if($hasVideo)
                     <div class="vnote pane" data-pane="video">
                         @if(str_contains((string) $embed, 'aparat.com'))
-                            <p class="vpn">{{ __('client.vpn_note') }} <a href="{{ $vurl }}" target="_blank" rel="noopener">{{ __('client.open_aparat') }}</a></p>
+                            <p class="vpn">{{ __('client.vpn_note') }} <a href="{{ $vurl }}" target="_blank" rel="noopener">{{ __('client.open_aparat') }}<svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></p>
                         @endif
-                        @if(count($shots))<button type="button" class="btn s" style="padding:9px 22px" data-goto="images">🖼 {{ __('client.view_images') }}</button>@endif
+                        @if(count($shots))<button type="button" class="btn s" style="padding:9px 22px" data-goto="images"><svg class="pi st" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5L7 20"/></svg>{{ __('client.view_images') }}</button>@endif
                     </div>
                 @endif
                 @if(count($shots))
@@ -659,7 +667,7 @@
                     @if($hasVideo)
                         <div class="vhint">
                             <p>{{ __('client.modal_video_hint') }}</p>
-                            <button type="button" class="pill vid" data-goto="video">{{ __('client.watch_video') }}</button>
+                            <button type="button" class="pill vid" data-goto="video"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>{{ __('client.watch_video') }}</button>
                         </div>
                     @endif
                 </div>
