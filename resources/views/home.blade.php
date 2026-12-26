@@ -102,6 +102,10 @@
                                  loading="lazy"
                                  class="absolute inset-0 w-full h-full object-cover object-top opacity-75 transition duration-500 group-hover:scale-105 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-[#0a0b0e] via-[#0a0b0e]/25 to-transparent"></div>
+                        @else
+                            {{-- پروژه‌ای که اسکرین‌شات ندارد (مثل API) --}}
+                            <div aria-hidden="true" dir="ltr"
+                                 style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono',monospace; font-size:3rem; font-weight:700; color:#2ee6b8; opacity:.55;">{ API }</div>
                         @endif
                         @if($project->code_snippet)
                             <span class="absolute bottom-4 start-4 font-mono text-xs text-accent bg-[#0a0b0e]/85 border border-accent-dim/70 rounded-md px-3 py-1.5"

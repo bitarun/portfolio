@@ -240,8 +240,9 @@ class ProjectSeeder extends Seeder
                 'demo_url' => null,
                 'video_url_en' => null,
                 'video_url_fa' => null,
+                'code_snippet' => '$ php artisan test',
                 'order' => 6,
-                'is_featured' => false,
+                'is_featured' => true,
             ],
 
             // ============ 7. laravel-testing ============
