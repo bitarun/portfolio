@@ -5,10 +5,10 @@
 @section('content')
 
     {{-- ===================== HERO ===================== --}}
-    <section class="min-h-screen grid md:grid-cols-[1.15fr_0.85fr] items-center gap-10 px-6 md:px-20 pt-32">
-        <div class="reveal">
+    <section class="min-h-screen grid grid-cols-1 md:grid-cols-[1.15fr_0.85fr] items-center gap-10 px-6 md:px-20 pt-32">
+        <div class="reveal min-w-0">
             <div dir="ltr"
-                 class="font-mono text-sm max-w-md mb-8 bg-base-raise border border-base-line rounded-lg overflow-hidden">
+                 class="font-mono text-xs sm:text-sm max-w-md mb-8 bg-base-raise border border-base-line rounded-lg overflow-hidden">
                 <div class="flex items-center gap-2 px-3.5 py-2.5 bg-[#1a1c22] border-b border-base-line">
                     <span class="w-2.5 h-2.5 rounded-full bg-red-500"></span>
                     <span class="w-2.5 h-2.5 rounded-full bg-yellow-500"></span>
@@ -77,7 +77,7 @@
         <div class="text-sm text-accent flex items-center gap-2.5 mb-4">
             <span class="w-6 h-px bg-accent"></span> {{ __('home.projects_eyebrow') }}
         </div>
-        <div class="flex items-center justify-between mb-12">
+        <div class="flex flex-wrap items-center justify-between gap-y-4 mb-12">
             <h2 class="text-3xl md:text-4xl font-extrabold">{{ __('home.projects_title') }}</h2>
             <a href="{{ route('projects.index') }}"
                class="view-all-btn group inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#ff6a4d]/50 text-[#ff6a4d] text-sm font-medium hover:bg-[#ff6a4d]/10 transition ms-4 whitespace-nowrap">
@@ -170,6 +170,8 @@
             </div>
         @endforeach
     </section>
+
+    @include('partials.ai-section')
 
     {{-- ===================== ABOUT / BIO ===================== --}}
     <section id="about" class="px-6 md:px-16 py-24">

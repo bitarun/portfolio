@@ -124,7 +124,7 @@
 <body class="font-sans antialiased">
 
 <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur bg-base-bg/60 border-b border-transparent">
-    <div class="flex justify-between items-center px-6 md:px-16 py-5">
+    <div class="flex justify-between items-center px-4 sm:px-6 md:px-16 py-5">
         <a href="{{ route('home') }}" class="font-mono font-bold text-lg">
             Bita<span class="text-accent">D</span>ev
         </a>
@@ -138,7 +138,7 @@
             <a href="{{ route('home') }}#contact" class="hover:text-white transition">{{ __('nav.contact') }}</a>
         </div>
 
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 sm:gap-3">
             {{-- دکمه‌ی ساده‌ی صفحه‌ی کسب‌وکارها، فقط موبایل (بیرون از منو) --}}
             <a href="{{ route('client') }}" class="md:hidden px-3 py-1.5 rounded-full border border-base-line text-xs text-gray-300">{{ __('nav.business_short') }}</a>
             <div class="flex gap-2 font-mono text-xs">

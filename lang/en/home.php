@@ -18,6 +18,16 @@ return [
     'projects_eyebrow' => 'Portfolio',
     'projects_title' => 'Featured Projects',
 
+    'ai_eyebrow' => 'Me and AI',
+    'ai_title' => 'AI lends a hand, the code is on me',
+    'ai_pause' => 'Pause or resume the animation',
+    'ai_tools_label' => 'AI tools I use',
+    'ai_cards' => [
+        ['icon' => '🤖', 'title' => 'I’ve got a sidekick', 'text' => 'I lean on AI mostly for frontend work, and use it as an assistant on the backend too.'],
+        ['icon' => '🔍', 'title' => 'But I get the last look', 'text' => 'Before I call it done, I go through the code and review it myself.'],
+        ['icon' => '🛠️', 'title' => 'Something still broken?', 'text' => 'I track down the leftover problems and fix them myself.'],
+    ],
+
     'about_eyebrow' => 'About Me',
     'about_title' => 'Why Programming',
     'bio' => 'I&#x27;m a PHP / Laravel backend developer who loves solving problems and turning ideas into real, useful products that make a difference.<br><br>
