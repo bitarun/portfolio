@@ -14,7 +14,7 @@ return [
     'cta_projects' => 'View Projects',
     'cta_contact' => 'Get in Touch',
     'photo_placeholder' => 'Photo of Bita',
-    'photo_alt' => 'Illustrated portrait of Bita working at a computer',
+    'photo_alt' => 'Photo of Bita Badrkhani',
 
     'skills_eyebrow' => 'Skills',
     'skills_title' => 'The stack I build with',

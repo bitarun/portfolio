@@ -198,10 +198,10 @@
         </div>
         <h2 class="text-3xl md:text-4xl font-extrabold mb-12 max-w-xl">{{ __('home.about_title') }}</h2>
 
-        <div class="reveal grid md:grid-cols-[0.5fr_1.5fr] gap-12 items-center">
-            <div class="photo-frame w-full aspect-[3/5] rounded-2xl overflow-hidden">
+        <div class="reveal grid md:grid-cols-[0.75fr_1.25fr] gap-12 items-center">
+            <div class="photo-frame w-full max-w-sm mx-auto aspect-[3/4] rounded-2xl overflow-hidden">
                 <img
-                    src="{{ asset('images/profile-photo.jpg') }}"
+                    src="{{ asset('images/me-client.webp') }}"
                     alt="{{ __('home.photo_alt') }}"
                     loading="lazy"
                     class="w-full h-full object-cover object-center"

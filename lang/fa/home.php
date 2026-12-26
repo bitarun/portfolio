@@ -14,7 +14,7 @@ return [
     'cta_projects' => 'مشاهده پروژه‌ها',
     'cta_contact' => 'تماس با من',
     'photo_placeholder' => 'عکس بیتا',
-    'photo_alt' => 'تصویر گرافیکی بیتا پشت کامپیوتر',
+    'photo_alt' => 'عکس بیتا بدرخانی',
 
     'skills_eyebrow' => 'مهارت‌ها',
     'skills_title' => 'ابزارهایی که با آن‌ها می‌سازم',
