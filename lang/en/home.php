@@ -7,6 +7,10 @@ return [
     'hero_title' => 'I build systems that work <span class="text-accent">behind the scenes</span>, and work right.',
     'whoami' => 'bita — php / laravel backend developer',
     'hero_subtitle' => 'PHP / Laravel backend developer focused on API architecture, queues, Redis and Docker.',
+    'hero_hello' => 'Hi, I’m Bita 👋',
+    'hero_status' => 'Qom, Iran · Open to on-site or remote work',
+    'cta_cv' => 'My CV',
+    'cta_github' => 'My code on GitHub',
     'cta_projects' => 'View Projects',
     'cta_contact' => 'Get in Touch',
     'photo_placeholder' => 'Photo of Bita',
@@ -29,12 +33,12 @@ return [
     ],
 
     'about_eyebrow' => 'About Me',
-    'about_title' => 'Why Programming',
-    'bio' => 'I&#x27;m a PHP / Laravel backend developer who loves solving problems and turning ideas into real, useful products that make a difference.<br><br>
+    'about_title' => 'My path',
+    'bio' => 'In 2019 I built an online store in plain PHP, on an MVC core I wrote myself. In 2023 I came back and moved to Laravel.<br><br>
 
-I&#x27;ve built several Laravel projects and worked with payment systems, real-time chat, APIs, Redis, and queues. Now, I&#x27;m excited to find my first professional opportunity, join a great team, and put my skills into practice on real-world projects.<br><br>
+Since then I have built a store, a learning platform, a video-sharing app and an API, and published a package on Packagist.<br><br>
 
-I can&#x27;t wait to experience working in a professional environment, learn from my teammates, and contribute to building products that people actually use. For me, this isn&#x27;t just the start of a job; it&#x27;s the beginning of a journey I&#x27;ve been genuinely excited to take.',
+When I set a goal, I fight for it and try to do the work as well as it can be done. Now I’m looking for a team where I can learn and ship real work.',
 
     'contact_eyebrow' => 'Get in Touch',
     'contact_title' => "Let's Talk",

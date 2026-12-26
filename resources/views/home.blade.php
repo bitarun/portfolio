@@ -5,36 +5,50 @@
 @section('content')
 
     {{-- ===================== HERO ===================== --}}
-    <section class="min-h-screen grid grid-cols-1 md:grid-cols-[1.15fr_0.85fr] items-center gap-10 px-6 md:px-20 pt-32">
+    <section class="min-h-screen grid grid-cols-1 md:grid-cols-[1.15fr_0.85fr] items-center gap-10 px-6 md:px-20 pt-24">
         <div class="reveal min-w-0">
+            {{-- معرفی: اسم، شهر و آماده‌به‌کار بودن --}}
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:.35rem 1.25rem; margin-bottom:.9rem">
+                <p style="font-size:1.35rem; font-weight:800">{{ __('home.hero_hello') }}</p>
+                <p style="display:flex; align-items:center; gap:.5rem; font-size:.9rem; color:#9ca3af">
+                    <span style="width:.55rem; height:.55rem; flex:none; border-radius:99px; background:#2ee6b8; box-shadow:0 0 0 4px rgba(46,230,184,.18)"></span>
+                    {{ __('home.hero_status') }}
+                </p>
+            </div>
+
             <div dir="ltr"
-                 class="font-mono text-xs sm:text-sm max-w-md mb-8 bg-base-raise border border-base-line rounded-lg overflow-hidden">
+                 class="font-mono text-xs sm:text-sm max-w-md mb-5 bg-base-raise border border-base-line rounded-lg overflow-hidden">
                 <div class="flex items-center gap-2 px-3.5 py-2.5 bg-[#1a1c22] border-b border-base-line">
                     <span class="w-2.5 h-2.5 rounded-full bg-red-500"></span>
                     <span class="w-2.5 h-2.5 rounded-full bg-yellow-500"></span>
                     <span class="w-2.5 h-2.5 rounded-full bg-green-500"></span>
                     <span class="text-gray-500 text-xs ms-2">bita@server: ~</span>
                 </div>
-                <div class="px-5 py-4 text-left">
+                <div class="px-4 sm:px-5 py-3 text-left">
                     <div class="text-gray-400"><span class="text-accent">$</span> whoami</div>
                     <div class="terminal-typed">{{ __('home.whoami') }}</div>
                 </div>
             </div>
 
-            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight max-w-2xl mb-5">
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight max-w-2xl mb-4">
                 {!! __('home.hero_title') !!}
             </h1>
-            <p class="text-lg text-gray-400 max-w-md mb-9">{{ __('home.hero_subtitle') }}</p>
+            <p class="text-lg text-gray-400 max-w-md mb-6">{{ __('home.hero_subtitle') }}</p>
 
-            <div class="flex gap-4">
+            <div class="flex flex-wrap gap-3 sm:gap-4">
                 <a href="{{ route('projects.index') }}"
-                   class="btn-accent-lift px-7 py-3.5 rounded-lg font-semibold bg-accent text-[#08110d] hover:bg-[#4ff2c9] transition">
+                   class="btn-accent-lift px-5 sm:px-7 py-3.5 rounded-lg font-semibold bg-accent text-[#08110d] hover:bg-[#4ff2c9] transition">
                     {{ __('home.cta_projects') }}
                 </a>
                 <a href="#contact"
-                   class="px-7 py-3.5 rounded-lg font-semibold border border-base-line hover:bg-base-raise transition">
+                   class="px-5 sm:px-7 py-3.5 rounded-lg font-semibold border border-base-line hover:bg-base-raise transition">
                     {{ __('home.cta_contact') }}
                 </a>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:1.5rem; margin-top:1rem; font-size:.95rem; color:#2ee6b8">
+                <a href="{{ route('cv') }}" class="hover:underline">📄 {{ __('home.cta_cv') }}</a>
+                <a href="{{ config('portfolio.github') }}" target="_blank" rel="noopener" class="hover:underline">💻 {{ __('home.cta_github') }}</a>
             </div>
         </div>
 

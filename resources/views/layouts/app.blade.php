@@ -134,13 +134,10 @@
             <a href="{{ route('home') }}#skills" class="hover:text-white transition">{{ __('nav.skills') }}</a>
             <a href="{{ route('home') }}#about" class="hover:text-white transition">{{ __('nav.about') }}</a>
             <a href="{{ route('cv') }}" class="hover:text-white transition">{{ __('nav.cv') }}</a>
-            <a href="{{ route('client') }}" class="hover:text-white transition">{{ __('nav.business') }}</a>
             <a href="{{ route('home') }}#contact" class="hover:text-white transition">{{ __('nav.contact') }}</a>
         </div>
 
         <div class="flex items-center gap-2 sm:gap-3">
-            {{-- دکمه‌ی ساده‌ی صفحه‌ی کسب‌وکارها، فقط موبایل (بیرون از منو) --}}
-            <a href="{{ route('client') }}" class="md:hidden px-3 py-1.5 rounded-full border border-base-line text-xs text-gray-300">{{ __('nav.business_short') }}</a>
             <div class="flex gap-2 font-mono text-xs">
                 <a href="{{ route('locale.switch', 'fa') }}"
                    class="px-3 py-1.5 rounded-full border {{ app()->getLocale() === 'fa' ? 'border-accent text-accent' : 'border-base-line text-gray-400' }}">FA</a>
